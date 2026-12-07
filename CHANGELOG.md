@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.1.5
+
+- Automated native package rebuild against the latest distribution SDKs on supported KWin source branches.
+- Binaries still require their exact build-time KWin package; CI checks are not physical desktop validation.
+
 ## 0.1.4
 
 - Automated native package rebuild against the latest distribution SDKs on supported KWin source branches.
